@@ -33,6 +33,17 @@ git push -u origin main
 
 然后在仓库 Settings → Pages 里把 Source 设为 `main` / root。
 
+## 换成自己的照片
+
+页面上有 6 个圆形相框，挂在金色彩带上，会随树一起旋转，转到背面时自动变暗。
+
+替换方法（不用改代码）：把 `photos/` 里的 `1.jpg` 到 `6.jpg` 换成你自己的图，**文件名保持一致**即可。
+
+- 建议 **正方形**，480×480 或更大，jpg/png 都行（png 记得把文件名改成 `.png` 的同时改 `index.html` 里的 `PHOTO_SRC` 列表）
+- 非正方形也能用，程序会居中裁成正方形，人脸尽量放中间
+- 想加更多照片：把新图放进去，然后在 `index.html` 里搜索 `PHOTO_SRC`，按格式往下补一行 `'photos/7.jpg',`
+- 想减少：删掉 `PHOTO_SRC` 里对应的那一行
+
 ## 想改成自己的
 
 - 标题：搜索 `<h1>Merry Christmas</h1>`
